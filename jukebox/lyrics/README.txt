@@ -22,6 +22,7 @@ decked_vaporchrome_slowed.lrc                                 DECKED - VAPORCHRO
 deftones_l_mirl.lrc                                           Deftones - (L)MIRL
 deftones_cherry_waves.lrc                                     Deftones - Cherry Waves
 deftones_entombed.lrc                                         Deftones - Entombed
+deftones_rosemary.lrc                                         Deftones - Rosemary
 devi_mccallion_i_want_things_to_be_beautiful.lrc              Devi McCallion - I WANT THINGS TO BE BEAUTIFUL
 dexter_and_the_moonrocks_freakin_out.lrc                      Dexter and The Moonrocks - Freakin’ Out
 dj_anemia_crier_sixnite_archangel_slowed.lrc                  DJ Anemia, crier, sixnite - archangel (Slowed)
@@ -41,6 +42,7 @@ eric_prydz_call_on_me.lrc                                     Eric Prydz - Call 
 evan_fong_spawn.lrc                                           Evan Fong - Spawn!
 evan_fong_this_one_s_for_me.lrc                               Evan Fong - This One's For Me
 field_trip.lrc                                                FIELD TRIP - ¥
+foreigner_juke_box_hero.lrc                                   Foreigner - Juke Box Hero
 foster_the_people_pumped_up_kicks.lrc                         Foster The People - Pumped Up Kicks
 frank_sinatra_fly_me_to_the_moon.lrc                          Frank Sinatra - Fly Me To The Moon
 frankjavcee_simpsonwave.lrc                                   FrankJavCee - Simpsonwave
@@ -64,6 +66,7 @@ lady_gaga_judas.lrc                                           Lady Gaga - Judas
 lady_gaga_poker_face.lrc                                      Lady Gaga - Poker Face
 loathe_block_of_flats.lrc                                     Loathe - Block Of Flats
 loathe_fangs.lrc                                              Loathe - Fangs
+loathe_no_stranger_to_you.lrc                                 Loathe - No Stranger To You...
 lonown_riserayss_worry.lrc                                    LONOWN, riserayss - worry
 mariya_takeuchi_plastic_love.lrc                              Mariya Takeuchi - Plastic Love
 martin_garrix_animals.lrc                                     Martin Garrix - Animals
@@ -77,7 +80,9 @@ molchat_doma_kletka.lrc                                       Molchat Doma - Kle
 molchat_doma.lrc                                              Molchat Doma - Судно (Борис Рижий)
 mr_kitty_habits_feat_pastel_ghost.lrc                         Mr.Kitty - Habits (feat. PASTEL GHOST)
 m_s_y_m_s_trill_bans.lrc                                      más y más - trill bans
+nothing_nowhere_haunted_home.lrc                              nothing,nowhere. - Haunted Home
 nothing_nowhere_ruiner.lrc                                    nothing,nowhere. - ruiner
+pantera_floods.lrc                                            Pantera - Floods
 pinegrove_need_2.lrc                                          Pinegrove - Need 2
 pitbull_international_love_feat_chris_brown.lrc               Pitbull - International Love (feat. Chris Brown)
 radiohead_weird_fishes_arpeggi.lrc                            Radiohead - Weird Fishes/Arpeggi
@@ -115,4 +120,5 @@ wiv_i_love_u_slowed_reverb.lrc                                wiv - i love u. (s
 young_thug_meek_mill_t_shyne_that_go.lrc                      Young Thug, Meek Mill & T-Shyne - That Go!
 zedd_clarity_feat_foxes.lrc                                   Zedd - Clarity (feat. Foxes)
 zyzz_malo_tebya_hardstyle_remix.lrc                           Zyzz - Malo Tebya (Hardstyle Remix)
-song_115.lrc                                                  Кино - Пачка сигарет
+song_c8dabe89.lrc                                             Кино - Пачка сигарет
+song_6940531e.lrc                                             Кино - Спокойная ночь
